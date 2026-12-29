@@ -2,6 +2,10 @@
   "id": "teacher",
   "skills": [
     "dataskill-lesson-planner",
+    "dataskill-worksheet",
+    "dataskill-quiz",
+    "dataskill-rubric",
+    "dataskill-parent-note",
     "dataskill-morph"
   ]
 }

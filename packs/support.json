@@ -2,6 +2,9 @@
   "id": "support",
   "skills": [
     "dataskill-customer-support",
-    "dataskill-complaint-handler"
+    "dataskill-complaint-handler",
+    "dataskill-ticket-triage",
+    "dataskill-faq",
+    "dataskill-sales-followup"
   ]
 }

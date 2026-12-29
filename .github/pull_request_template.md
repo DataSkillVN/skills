@@ -1,0 +1,5 @@
+- [ ] Có quyền chia sẻ theo MIT và đã kiểm tra nguồn
+- [ ] Không chứa dữ liệu cá nhân hay bí mật
+- [ ] Có SKILL.md, example.md, LICENSE và catalog/skills.json
+- [ ] Nêu quyền truy cập, kết quả thử và giới hạn
+- [ ] Người duyệt đã đọc các thay đổi trước khi chạy mã
