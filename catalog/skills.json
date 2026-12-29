@@ -194,5 +194,682 @@
       "codex"
     ],
     "validation": "local-file-tests"
+  },
+  {
+    "name": "dataskill-quiz",
+    "title": {
+      "vi": "Soạn đề ôn tập",
+      "en": "Build a practice quiz"
+    },
+    "industries": [
+      "education"
+    ],
+    "keywords": [
+      "trắc nghiệm",
+      "đề kiểm tra",
+      "ra đề",
+      "ôn bài",
+      "câu hỏi ôn tập",
+      "kiểm tra kiến thức"
+    ],
+    "path": "skills/dataskill-quiz",
+    "version": "1.0.0",
+    "source": "original",
+    "license": "MIT",
+    "targets": [
+      "antigravity",
+      "claude-code",
+      "codex"
+    ],
+    "validation": "example-provided",
+    "example": "Lớp 5, một câu về 25% của 80.",
+    "expected": "20. Chia 80 cho 4. Đáp án nhiễu 25 và 40."
+  },
+  {
+    "name": "dataskill-rubric",
+    "title": {
+      "vi": "Lập bảng tiêu chí chấm bài",
+      "en": "Create a grading rubric"
+    },
+    "industries": [
+      "education"
+    ],
+    "keywords": [
+      "chấm điểm",
+      "rubric",
+      "thang điểm",
+      "đánh giá bài làm"
+    ],
+    "path": "skills/dataskill-rubric",
+    "version": "1.0.0",
+    "source": "original",
+    "license": "MIT",
+    "targets": [
+      "antigravity",
+      "claude-code",
+      "codex"
+    ],
+    "validation": "example-provided",
+    "example": "Chấm bài nói 10 điểm, nội dung chiếm 60%.",
+    "expected": "Nội dung 6, trình bày 4. Nêu mốc 0, nửa và tối đa mỗi phần."
+  },
+  {
+    "name": "dataskill-worksheet",
+    "title": {
+      "vi": "Tạo phiếu học tập",
+      "en": "Design a worksheet"
+    },
+    "industries": [
+      "education"
+    ],
+    "keywords": [
+      "bài tập nhóm",
+      "phiếu bài tập",
+      "phiếu học tập",
+      "hoạt động trên lớp"
+    ],
+    "path": "skills/dataskill-worksheet",
+    "version": "1.0.0",
+    "source": "original",
+    "license": "MIT",
+    "targets": [
+      "antigravity",
+      "claude-code",
+      "codex"
+    ],
+    "validation": "example-provided",
+    "example": "Phiếu 10 phút về đổi mét sang cm.",
+    "expected": "2 phút mẫu 1 m = 100 cm, 5 phút luyện, 3 phút vận dụng đo bàn."
+  },
+  {
+    "name": "dataskill-parent-note",
+    "title": {
+      "vi": "Soạn tin gửi phụ huynh",
+      "en": "Draft a family notice"
+    },
+    "industries": [
+      "education",
+      "support"
+    ],
+    "keywords": [
+      "nhắn phụ huynh",
+      "họp phụ huynh",
+      "thông báo lớp",
+      "nhắc lịch học"
+    ],
+    "path": "skills/dataskill-parent-note",
+    "version": "1.0.0",
+    "source": "original",
+    "license": "MIT",
+    "targets": [
+      "antigravity",
+      "claude-code",
+      "codex"
+    ],
+    "validation": "example-provided",
+    "example": "Nhắc lớp 6A mang thước vào tiết Toán thứ Hai.",
+    "expected": "Kính nhờ phụ huynh lớp 6A nhắc các em mang thước cho tiết Toán thứ Hai. Gia đình đã nhận tin vui lòng xác nhận giúp cô/thầy."
+  },
+  {
+    "name": "dataskill-faq",
+    "title": {
+      "vi": "Xây dựng bộ câu hỏi thường gặp",
+      "en": "Build a support FAQ"
+    },
+    "industries": [
+      "support",
+      "sales"
+    ],
+    "keywords": [
+      "hỏi đáp",
+      "faq",
+      "câu hỏi thường gặp",
+      "khách hay hỏi"
+    ],
+    "path": "skills/dataskill-faq",
+    "version": "1.0.0",
+    "source": "original",
+    "license": "MIT",
+    "targets": [
+      "antigravity",
+      "claude-code",
+      "codex"
+    ],
+    "validation": "example-provided",
+    "example": "Khách hỏi mở cửa mấy giờ và giờ làm việc. Cửa hàng mở 8–17h ngày thường.",
+    "expected": "Gộp thành một mục về giờ mở cửa. Cuối tuần chưa có thông tin."
+  },
+  {
+    "name": "dataskill-ticket-triage",
+    "title": {
+      "vi": "Phân luồng yêu cầu hỗ trợ",
+      "en": "Triage support tickets"
+    },
+    "industries": [
+      "support",
+      "management"
+    ],
+    "keywords": [
+      "chia ticket",
+      "phân loại yêu cầu",
+      "ưu tiên ticket",
+      "phân luồng hỗ trợ"
+    ],
+    "path": "skills/dataskill-ticket-triage",
+    "version": "1.0.0",
+    "source": "original",
+    "license": "MIT",
+    "targets": [
+      "antigravity",
+      "claude-code",
+      "codex"
+    ],
+    "validation": "example-provided",
+    "example": "Toàn cửa hàng mất thanh toán, một khách muốn đổi avatar.",
+    "expected": "Chuyển lỗi thanh toán diện rộng cho vận hành trước. Yêu cầu avatar vào hàng hỗ trợ thường."
+  },
+  {
+    "name": "dataskill-sales-followup",
+    "title": {
+      "vi": "Nhắn lại khách sau tư vấn",
+      "en": "Follow up a sales conversation"
+    },
+    "industries": [
+      "sales",
+      "support"
+    ],
+    "keywords": [
+      "chăm lại khách",
+      "khách chưa trả lời",
+      "nhắc khách",
+      "follow up",
+      "khách im lặng"
+    ],
+    "path": "skills/dataskill-sales-followup",
+    "version": "1.0.0",
+    "source": "original",
+    "license": "MIT",
+    "targets": [
+      "antigravity",
+      "claude-code",
+      "codex"
+    ],
+    "validation": "example-provided",
+    "example": "Khách đang cân nhắc lớp tối vì bận giờ làm.",
+    "expected": "Anh/chị muốn em gửi lịch học buổi tối để mình đối chiếu với giờ làm không ạ?"
+  },
+  {
+    "name": "dataskill-quote",
+    "title": {
+      "vi": "Lập báo giá bán hàng",
+      "en": "Prepare a sales quotation"
+    },
+    "industries": [
+      "sales",
+      "finance"
+    ],
+    "keywords": [
+      "báo giá",
+      "tính giá đơn hàng",
+      "quotation",
+      "chiết khấu"
+    ],
+    "path": "skills/dataskill-quote",
+    "version": "1.0.0",
+    "source": "original",
+    "license": "MIT",
+    "targets": [
+      "antigravity",
+      "claude-code",
+      "codex"
+    ],
+    "validation": "example-provided",
+    "example": "3 bộ giá 200.000 đồng/bộ, giảm 10% toàn đơn.",
+    "expected": "600.000 đồng trừ 60.000 đồng còn 540.000 đồng trước thuế và phí."
+  },
+  {
+    "name": "dataskill-product-copy",
+    "title": {
+      "vi": "Viết mô tả sản phẩm",
+      "en": "Write a product listing"
+    },
+    "industries": [
+      "sales",
+      "marketing"
+    ],
+    "keywords": [
+      "mô tả sản phẩm",
+      "mô tả shopee",
+      "đăng bán sản phẩm",
+      "listing"
+    ],
+    "path": "skills/dataskill-product-copy",
+    "version": "1.0.0",
+    "source": "original",
+    "license": "MIT",
+    "targets": [
+      "antigravity",
+      "claude-code",
+      "codex"
+    ],
+    "validation": "example-provided",
+    "example": "Bình nước 500 ml có quai xách, chưa biết chất liệu.",
+    "expected": "Bình nước 500 ml có quai xách, tiện mang theo. Cần xác nhận chất liệu."
+  },
+  {
+    "name": "dataskill-content-calendar",
+    "title": {
+      "vi": "Lên lịch nội dung",
+      "en": "Plan a content calendar"
+    },
+    "industries": [
+      "marketing",
+      "management"
+    ],
+    "keywords": [
+      "lịch đăng bài",
+      "kế hoạch truyền thông",
+      "lịch nội dung",
+      "content plan",
+      "đăng gì tuần này"
+    ],
+    "path": "skills/dataskill-content-calendar",
+    "version": "1.0.0",
+    "source": "original",
+    "license": "MIT",
+    "targets": [
+      "antigravity",
+      "claude-code",
+      "codex"
+    ],
+    "validation": "example-provided",
+    "example": "Ba bài trong tuần cho lớp Excel, mục tiêu nhận đăng ký.",
+    "expected": "Thứ Hai mẹo hàm lọc, thứ Tư bài thực hành, thứ Sáu lịch học. Theo dõi lượt đăng ký theo bài."
+  },
+  {
+    "name": "dataskill-short-video",
+    "title": {
+      "vi": "Viết kịch bản video ngắn",
+      "en": "Script short videos"
+    },
+    "industries": [
+      "marketing",
+      "creative"
+    ],
+    "keywords": [
+      "kịch bản tiktok",
+      "video ngắn",
+      "reels",
+      "shorts",
+      "lời thoại video"
+    ],
+    "path": "skills/dataskill-short-video",
+    "version": "1.0.0",
+    "source": "original",
+    "license": "MIT",
+    "targets": [
+      "antigravity",
+      "claude-code",
+      "codex"
+    ],
+    "validation": "example-provided",
+    "example": "Video 15 giây hướng dẫn cố định hàng đầu Excel.",
+    "expected": "0–3 giây mất tiêu đề, 3–11 giây View → Freeze Panes → Freeze Top Row, 11–15 giây cuộn kiểm tra."
+  },
+  {
+    "name": "dataskill-campaign-review",
+    "title": {
+      "vi": "Đánh giá hiệu quả chiến dịch",
+      "en": "Review campaign results"
+    },
+    "industries": [
+      "marketing",
+      "data"
+    ],
+    "keywords": [
+      "chi phí quảng cáo",
+      "tỷ lệ chuyển đổi",
+      "đánh giá ads",
+      "hiệu quả chiến dịch",
+      "cpl"
+    ],
+    "path": "skills/dataskill-campaign-review",
+    "version": "1.0.0",
+    "source": "original",
+    "license": "MIT",
+    "targets": [
+      "antigravity",
+      "claude-code",
+      "codex"
+    ],
+    "validation": "example-provided",
+    "example": "Chi 990.000 đồng, 25 form, 8 người đăng ký thành công.",
+    "expected": "39.600 đồng/form, 123.750 đồng/đăng ký. Tỷ lệ từ form đến đăng ký là 32% nếu cùng nhóm."
+  },
+  {
+    "name": "dataskill-email",
+    "title": {
+      "vi": "Soạn email công việc",
+      "en": "Draft business email"
+    },
+    "industries": [
+      "office"
+    ],
+    "keywords": [
+      "email công việc",
+      "viết mail",
+      "soạn thư",
+      "gửi email",
+      "mail nhắc việc"
+    ],
+    "path": "skills/dataskill-email",
+    "version": "1.0.0",
+    "source": "original",
+    "license": "MIT",
+    "targets": [
+      "antigravity",
+      "claude-code",
+      "codex"
+    ],
+    "validation": "example-provided",
+    "example": "Nhờ team góp ý bản nháp trước 15h thứ Sáu.",
+    "expected": "Tiêu đề — Góp ý bản nháp trước 15h thứ Sáu. Nhờ cả nhóm phản hồi trực tiếp trong thư này giúp mình."
+  },
+  {
+    "name": "dataskill-weekly-report",
+    "title": {
+      "vi": "Tổng hợp báo cáo tuần",
+      "en": "Compile a weekly report"
+    },
+    "industries": [
+      "office",
+      "management"
+    ],
+    "keywords": [
+      "báo cáo tuần",
+      "tổng kết tuần",
+      "báo cáo tiến độ",
+      "weekly update"
+    ],
+    "path": "skills/dataskill-weekly-report",
+    "version": "1.0.0",
+    "source": "original",
+    "license": "MIT",
+    "targets": [
+      "antigravity",
+      "claude-code",
+      "codex"
+    ],
+    "validation": "example-provided",
+    "example": "A xong, A đã bàn giao, B chờ duyệt.",
+    "expected": "Một việc hoàn thành là A. B đang chờ duyệt, cần xác định người duyệt."
+  },
+  {
+    "name": "dataskill-sop",
+    "title": {
+      "vi": "Viết quy trình làm việc",
+      "en": "Write operating procedures"
+    },
+    "industries": [
+      "office",
+      "management"
+    ],
+    "keywords": [
+      "quy trình làm việc",
+      "quy trình nội bộ",
+      "chuẩn hóa quy trình",
+      "sop",
+      "hướng dẫn bàn giao"
+    ],
+    "path": "skills/dataskill-sop",
+    "version": "1.0.0",
+    "source": "original",
+    "license": "MIT",
+    "targets": [
+      "antigravity",
+      "claude-code",
+      "codex"
+    ],
+    "validation": "example-provided",
+    "example": "Tiếp nhận phiếu thiếu mã đơn.",
+    "expected": "Kiểm mã trước khi chuyển xử lý. Nếu thiếu, yêu cầu bổ sung qua kênh riêng và giữ trạng thái chờ."
+  },
+  {
+    "name": "dataskill-expense",
+    "title": {
+      "vi": "Phân loại chi phí",
+      "en": "Categorize expenses"
+    },
+    "industries": [
+      "finance",
+      "office"
+    ],
+    "keywords": [
+      "phân loại chi phí",
+      "bảng chi tiêu",
+      "chi phí tháng",
+      "chi tiêu văn phòng"
+    ],
+    "path": "skills/dataskill-expense",
+    "version": "1.0.0",
+    "source": "original",
+    "license": "MIT",
+    "targets": [
+      "antigravity",
+      "claude-code",
+      "codex"
+    ],
+    "validation": "example-provided",
+    "example": "Mua giấy 80.000 đồng và bút 20.000 đồng cùng kỳ.",
+    "expected": "Văn phòng phẩm 100.000 đồng nếu cả hai nằm trong cùng nhóm. Tổng khớp hai dòng."
+  },
+  {
+    "name": "dataskill-reconcile",
+    "title": {
+      "vi": "Đối chiếu công nợ",
+      "en": "Reconcile receivables"
+    },
+    "industries": [
+      "finance",
+      "data"
+    ],
+    "keywords": [
+      "đối chiếu công nợ",
+      "khớp giao dịch",
+      "đối soát thanh toán",
+      "còn nợ",
+      "đã thu bao nhiêu"
+    ],
+    "path": "skills/dataskill-reconcile",
+    "version": "1.0.0",
+    "source": "original",
+    "license": "MIT",
+    "targets": [
+      "antigravity",
+      "claude-code",
+      "codex"
+    ],
+    "validation": "example-provided",
+    "example": "Hóa đơn A 900.000 đồng, đã thu 400.000 và 200.000 đồng.",
+    "expected": "A đã thu 600.000 đồng, còn 300.000 đồng. Cần xác nhận cùng kỳ và không có hoàn tiền."
+  },
+  {
+    "name": "dataskill-job-description",
+    "title": {
+      "vi": "Viết mô tả tuyển dụng",
+      "en": "Draft a job description"
+    },
+    "industries": [
+      "hr",
+      "management"
+    ],
+    "keywords": [
+      "mô tả công việc",
+      "tuyển dụng",
+      "viết jd",
+      "tin tuyển người"
+    ],
+    "path": "skills/dataskill-job-description",
+    "version": "1.0.0",
+    "source": "original",
+    "license": "MIT",
+    "targets": [
+      "antigravity",
+      "claude-code",
+      "codex"
+    ],
+    "validation": "example-provided",
+    "example": "Tuyển nhân viên nhập liệu, kiểm tra trùng mỗi ngày.",
+    "expected": "Đầu ra là bảng đã rà soát. Yêu cầu biết lọc trùng, quy trình nội bộ có thể đào tạo."
+  },
+  {
+    "name": "dataskill-onboarding",
+    "title": {
+      "vi": "Lập kế hoạch hội nhập nhân viên",
+      "en": "Plan employee onboarding"
+    },
+    "industries": [
+      "hr",
+      "office"
+    ],
+    "keywords": [
+      "nhân viên mới",
+      "hội nhập nhân viên",
+      "onboarding",
+      "thử việc tuần đầu"
+    ],
+    "path": "skills/dataskill-onboarding",
+    "version": "1.0.0",
+    "source": "original",
+    "license": "MIT",
+    "targets": [
+      "antigravity",
+      "claude-code",
+      "codex"
+    ],
+    "validation": "example-provided",
+    "example": "Nhân viên hỗ trợ mới, sau một tuần biết trả lời ticket.",
+    "expected": "Ngày đầu xem quy trình, giữa tuần xử lý ticket giả, cuối tuần mentor duyệt câu trả lời mẫu."
+  },
+  {
+    "name": "dataskill-inventory",
+    "title": {
+      "vi": "Kiểm kê hàng tồn kho",
+      "en": "Reconcile inventory"
+    },
+    "industries": [
+      "logistics",
+      "sales"
+    ],
+    "keywords": [
+      "tồn kho",
+      "kiểm kê",
+      "nhập xuất tồn",
+      "lệch kho",
+      "hàng còn lại"
+    ],
+    "path": "skills/dataskill-inventory",
+    "version": "1.0.0",
+    "source": "original",
+    "license": "MIT",
+    "targets": [
+      "antigravity",
+      "claude-code",
+      "codex"
+    ],
+    "validation": "example-provided",
+    "example": "SKU A đầu 10, nhập 8, xuất 5, đếm 12.",
+    "expected": "Sổ còn 13, thực đếm 12, chênh lệch −1. Đề nghị kiểm tra chứng từ."
+  },
+  {
+    "name": "dataskill-survey",
+    "title": {
+      "vi": "Phân tích phản hồi khảo sát",
+      "en": "Analyze survey feedback"
+    },
+    "industries": [
+      "research",
+      "data",
+      "support"
+    ],
+    "keywords": [
+      "phản hồi khảo sát",
+      "ý kiến học viên",
+      "phiếu khảo sát",
+      "phân tích góp ý"
+    ],
+    "path": "skills/dataskill-survey",
+    "version": "1.0.0",
+    "source": "original",
+    "license": "MIT",
+    "targets": [
+      "antigravity",
+      "claude-code",
+      "codex"
+    ],
+    "validation": "example-provided",
+    "example": "Ba câu trả lời gồm hai ý muốn học tối, một ý muốn học sáng.",
+    "expected": "Tối 2/3, sáng 1/3. Chưa đủ cơ sở suy rộng cho toàn lớp."
+  },
+  {
+    "name": "dataskill-landing-review",
+    "title": {
+      "vi": "Rà soát trang giới thiệu",
+      "en": "Review a landing page"
+    },
+    "industries": [
+      "creative",
+      "tech",
+      "marketing"
+    ],
+    "keywords": [
+      "đánh giá landing page",
+      "rà soát giao diện",
+      "review ui",
+      "trang đích",
+      "kiểm tra mobile"
+    ],
+    "path": "skills/dataskill-landing-review",
+    "version": "1.0.0",
+    "source": "original",
+    "license": "MIT",
+    "targets": [
+      "antigravity",
+      "claude-code",
+      "codex"
+    ],
+    "validation": "example-provided",
+    "example": "Ảnh mobile cho thấy nút đăng ký bị thanh dưới che.",
+    "expected": "Chừa khoảng dưới bằng chiều cao thanh và vùng an toàn. Kiểm tra nút bấm được ở 320 và 390 px. Desktop chưa có ảnh."
+  },
+  {
+    "name": "dataskill-acceptance",
+    "title": {
+      "vi": "Viết kịch bản nghiệm thu",
+      "en": "Write acceptance tests"
+    },
+    "industries": [
+      "tech",
+      "management"
+    ],
+    "keywords": [
+      "nghiệm thu",
+      "test case",
+      "kiểm thử chức năng",
+      "tiêu chí chấp nhận",
+      "uat"
+    ],
+    "path": "skills/dataskill-acceptance",
+    "version": "1.0.0",
+    "source": "original",
+    "license": "MIT",
+    "targets": [
+      "antigravity",
+      "claude-code",
+      "codex"
+    ],
+    "validation": "example-provided",
+    "example": "Giỏ hàng cho nhập số nguyên từ 1 đến 10.",
+    "expected": "Thử 1, 5, 10 hợp lệ và 0, 11, 1.5 không hợp lệ. Trạng thái chưa chạy."
   }
 ]

@@ -2,7 +2,7 @@
 
 [English](README.en.md) · [Website](https://dataskill.cloud.run/) · [Đóng góp](CONTRIBUTING.md) · [MIT](LICENSE)
 
-Chọn việc cần làm, mở ví dụ và cài từng skill vào dự án. Bản 0.1.0 gồm 7 skill Việt – Anh. Hai skill có mã Python đi kèm, năm skill còn lại hướng dẫn trợ lý xử lý nội dung.
+30 skill Việt – Anh cho 8 bộ công việc. Chọn một ví dụ, kiểm tra nguồn và cài trong thư mục dự án.
 
 | Công việc | Tên cài đặt | Thử ngay |
 |---|---|---|
@@ -13,6 +13,29 @@ Chọn việc cần làm, mở ví dụ và cài từng skill vào dự án. B�
 | [Biên bản cuộc họp](skills/dataskill-meeting-minutes/SKILL.md) | `dataskill-meeting-minutes` | [ Ví dụ ](skills/dataskill-meeting-minutes/example.md) |
 | [Viết bài cộng đồng](skills/dataskill-social-content/SKILL.md) | `dataskill-social-content` | [ Ví dụ ](skills/dataskill-social-content/example.md) |
 | [Kiểm tra chất lượng CSV](skills/dataskill-csv-audit/SKILL.md) | `dataskill-csv-audit` | [ Ví dụ ](skills/dataskill-csv-audit/example.md) |
+| [Soạn đề ôn tập](skills/dataskill-quiz/SKILL.md) | `dataskill-quiz` | [Demo](skills/dataskill-quiz/example.md) |
+| [Lập bảng tiêu chí chấm bài](skills/dataskill-rubric/SKILL.md) | `dataskill-rubric` | [Demo](skills/dataskill-rubric/example.md) |
+| [Tạo phiếu học tập](skills/dataskill-worksheet/SKILL.md) | `dataskill-worksheet` | [Demo](skills/dataskill-worksheet/example.md) |
+| [Soạn tin gửi phụ huynh](skills/dataskill-parent-note/SKILL.md) | `dataskill-parent-note` | [Demo](skills/dataskill-parent-note/example.md) |
+| [Xây dựng bộ câu hỏi thường gặp](skills/dataskill-faq/SKILL.md) | `dataskill-faq` | [Demo](skills/dataskill-faq/example.md) |
+| [Phân luồng yêu cầu hỗ trợ](skills/dataskill-ticket-triage/SKILL.md) | `dataskill-ticket-triage` | [Demo](skills/dataskill-ticket-triage/example.md) |
+| [Nhắn lại khách sau tư vấn](skills/dataskill-sales-followup/SKILL.md) | `dataskill-sales-followup` | [Demo](skills/dataskill-sales-followup/example.md) |
+| [Lập báo giá bán hàng](skills/dataskill-quote/SKILL.md) | `dataskill-quote` | [Demo](skills/dataskill-quote/example.md) |
+| [Viết mô tả sản phẩm](skills/dataskill-product-copy/SKILL.md) | `dataskill-product-copy` | [Demo](skills/dataskill-product-copy/example.md) |
+| [Lên lịch nội dung](skills/dataskill-content-calendar/SKILL.md) | `dataskill-content-calendar` | [Demo](skills/dataskill-content-calendar/example.md) |
+| [Viết kịch bản video ngắn](skills/dataskill-short-video/SKILL.md) | `dataskill-short-video` | [Demo](skills/dataskill-short-video/example.md) |
+| [Đánh giá hiệu quả chiến dịch](skills/dataskill-campaign-review/SKILL.md) | `dataskill-campaign-review` | [Demo](skills/dataskill-campaign-review/example.md) |
+| [Soạn email công việc](skills/dataskill-email/SKILL.md) | `dataskill-email` | [Demo](skills/dataskill-email/example.md) |
+| [Tổng hợp báo cáo tuần](skills/dataskill-weekly-report/SKILL.md) | `dataskill-weekly-report` | [Demo](skills/dataskill-weekly-report/example.md) |
+| [Viết quy trình làm việc](skills/dataskill-sop/SKILL.md) | `dataskill-sop` | [Demo](skills/dataskill-sop/example.md) |
+| [Phân loại chi phí](skills/dataskill-expense/SKILL.md) | `dataskill-expense` | [Demo](skills/dataskill-expense/example.md) |
+| [Đối chiếu công nợ](skills/dataskill-reconcile/SKILL.md) | `dataskill-reconcile` | [Demo](skills/dataskill-reconcile/example.md) |
+| [Viết mô tả tuyển dụng](skills/dataskill-job-description/SKILL.md) | `dataskill-job-description` | [Demo](skills/dataskill-job-description/example.md) |
+| [Lập kế hoạch hội nhập nhân viên](skills/dataskill-onboarding/SKILL.md) | `dataskill-onboarding` | [Demo](skills/dataskill-onboarding/example.md) |
+| [Kiểm kê hàng tồn kho](skills/dataskill-inventory/SKILL.md) | `dataskill-inventory` | [Demo](skills/dataskill-inventory/example.md) |
+| [Phân tích phản hồi khảo sát](skills/dataskill-survey/SKILL.md) | `dataskill-survey` | [Demo](skills/dataskill-survey/example.md) |
+| [Rà soát trang giới thiệu](skills/dataskill-landing-review/SKILL.md) | `dataskill-landing-review` | [Demo](skills/dataskill-landing-review/example.md) |
+| [Viết kịch bản nghiệm thu](skills/dataskill-acceptance/SKILL.md) | `dataskill-acceptance` | [Demo](skills/dataskill-acceptance/example.md) |
 
 ## Cài một skill
 
@@ -62,7 +85,7 @@ Trình chiếu trong PowerPoint tương thích để xem hiệu ứng. Bản xem
 
 ## Dành cho người phát triển
 
-Bốn [bộ gợi ý](packs/) cho giáo viên, văn phòng, chăm sóc khách hàng và marketing là danh sách chọn skill, không tự cài. [Danh mục](catalog/skills.json) dùng đường dẫn tương đối. Trường targets ghi công cụ hướng đến. Kiểm tra cài đặt không đảm bảo chất lượng câu trả lời của mọi mô hình. Kho hiện chỉ chứa DataSkill Originals. Skill bên ngoài cần giữ nguồn và giấy phép riêng.
+Tám [bộ gợi ý](packs/) là danh sách chọn skill, không tự cài. [Danh mục](catalog/skills.json) dùng đường dẫn tương đối. Trường targets ghi công cụ hướng đến. Kiểm tra cài đặt không đảm bảo chất lượng câu trả lời của mọi mô hình. Kho hiện chỉ chứa DataSkill Originals. Skill bên ngoài cần giữ nguồn và giấy phép riêng.
 
 Chạy tại gốc kho trong môi trường Python riêng để kiểm tra cấu trúc, CSV và chuyển cảnh XML.
 
