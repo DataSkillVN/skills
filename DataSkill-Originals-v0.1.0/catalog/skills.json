@@ -1,0 +1,198 @@
+[
+  {
+    "name": "dataskill-morph",
+    "title": {
+      "vi": "Tạo PowerPoint có chuyển cảnh Morph",
+      "en": "Create editable PowerPoint Morph slides"
+    },
+    "industries": [
+      "office",
+      "education",
+      "marketing"
+    ],
+    "keywords": [
+      "PowerPoint",
+      "slide",
+      "thuyết trình",
+      "pptx",
+      "Morph"
+    ],
+    "path": "skills/dataskill-morph",
+    "version": "0.1.0",
+    "source": "original",
+    "license": "MIT",
+    "targets": [
+      "antigravity",
+      "claude-code",
+      "codex"
+    ],
+    "validation": "local-file-tests"
+  },
+  {
+    "name": "dataskill-customer-support",
+    "title": {
+      "vi": "Chăm sóc khách hàng",
+      "en": "Draft customer support replies"
+    },
+    "industries": [
+      "support",
+      "sales"
+    ],
+    "keywords": [
+      "CSKH",
+      "chăm sóc khách hàng",
+      "trả lời inbox",
+      "customer service",
+      "support ticket"
+    ],
+    "path": "skills/dataskill-customer-support",
+    "version": "0.1.0",
+    "source": "original",
+    "license": "MIT",
+    "targets": [
+      "antigravity",
+      "claude-code",
+      "codex"
+    ],
+    "validation": "structure-only"
+  },
+  {
+    "name": "dataskill-complaint-handler",
+    "title": {
+      "vi": "Xử lý khiếu nại",
+      "en": "Triage and escalate complaints"
+    },
+    "industries": [
+      "support",
+      "sales"
+    ],
+    "keywords": [
+      "khiếu nại",
+      "hoàn tiền",
+      "đổi trả",
+      "complaint",
+      "escalation"
+    ],
+    "path": "skills/dataskill-complaint-handler",
+    "version": "0.1.0",
+    "source": "original",
+    "license": "MIT",
+    "targets": [
+      "antigravity",
+      "claude-code",
+      "codex"
+    ],
+    "validation": "structure-only"
+  },
+  {
+    "name": "dataskill-lesson-planner",
+    "title": {
+      "vi": "Soạn giáo án",
+      "en": "Plan a classroom lesson"
+    },
+    "industries": [
+      "education"
+    ],
+    "keywords": [
+      "giáo viên",
+      "bài giảng",
+      "giáo án",
+      "lesson plan",
+      "teaching"
+    ],
+    "path": "skills/dataskill-lesson-planner",
+    "version": "0.1.0",
+    "source": "original",
+    "license": "MIT",
+    "targets": [
+      "antigravity",
+      "claude-code",
+      "codex"
+    ],
+    "validation": "structure-only"
+  },
+  {
+    "name": "dataskill-meeting-minutes",
+    "title": {
+      "vi": "Biên bản cuộc họp",
+      "en": "Extract decisions and action items"
+    },
+    "industries": [
+      "office",
+      "management"
+    ],
+    "keywords": [
+      "biên bản",
+      "họp",
+      "ghi chú",
+      "meeting notes",
+      "action items"
+    ],
+    "path": "skills/dataskill-meeting-minutes",
+    "version": "0.1.0",
+    "source": "original",
+    "license": "MIT",
+    "targets": [
+      "antigravity",
+      "claude-code",
+      "codex"
+    ],
+    "validation": "structure-only"
+  },
+  {
+    "name": "dataskill-social-content",
+    "title": {
+      "vi": "Viết bài cộng đồng",
+      "en": "Write community posts"
+    },
+    "industries": [
+      "marketing",
+      "sales"
+    ],
+    "keywords": [
+      "Facebook",
+      "content",
+      "viết bài",
+      "fanpage",
+      "social media"
+    ],
+    "path": "skills/dataskill-social-content",
+    "version": "0.1.0",
+    "source": "original",
+    "license": "MIT",
+    "targets": [
+      "antigravity",
+      "claude-code",
+      "codex"
+    ],
+    "validation": "structure-only"
+  },
+  {
+    "name": "dataskill-csv-audit",
+    "title": {
+      "vi": "Kiểm tra chất lượng CSV",
+      "en": "Audit CSV data quality"
+    },
+    "industries": [
+      "office",
+      "data"
+    ],
+    "keywords": [
+      "CSV",
+      "dữ liệu trùng",
+      "ô trống",
+      "bảng tính",
+      "duplicate rows"
+    ],
+    "path": "skills/dataskill-csv-audit",
+    "version": "0.1.0",
+    "source": "original",
+    "license": "MIT",
+    "targets": [
+      "antigravity",
+      "claude-code",
+      "codex"
+    ],
+    "validation": "local-file-tests"
+  }
+]

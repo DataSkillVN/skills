@@ -1,0 +1,14 @@
+interface:
+  display_name: DataSkill Morph
+  short_description: Tạo PowerPoint với chuyển cảnh Morph giữa các đối tượng
+  default_prompt: Dùng $dataskill-morph để tạo một bộ PowerPoint có chuyển cảnh Morph
+    và kiểm tra tệp trước khi gửi.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
