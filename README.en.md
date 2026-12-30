@@ -2,7 +2,7 @@
 
 [Tiếng Việt](README.md) · [Website](https://dataskill.cloud.run/) · [Contribute](CONTRIBUTING.md) · [MIT](LICENSE)
 
-30 bilingual skills in 8 packs. Review an example and its source before installing in your project.
+36 skills in 10 packs. Review an example and its source before installing in your project.
 
 | Task | Skill ID | Try it |
 |---|---|---|
@@ -36,6 +36,16 @@
 | [Analyze survey feedback](skills/dataskill-survey/SKILL.md) | `dataskill-survey` | [Demo](skills/dataskill-survey/example.md) |
 | [Review a landing page](skills/dataskill-landing-review/SKILL.md) | `dataskill-landing-review` | [Demo](skills/dataskill-landing-review/example.md) |
 | [Write acceptance tests](skills/dataskill-acceptance/SKILL.md) | `dataskill-acceptance` | [Demo](skills/dataskill-acceptance/example.md) |
+| [Build an editable slide narrative](skills/dataskill-slide-studio/SKILL.md) | `dataskill-slide-studio` | [Demo](skills/dataskill-slide-studio/example.md) |
+| [Design a distinctive interface](skills/dataskill-ui-craft/SKILL.md) | `dataskill-ui-craft` | [Demo](skills/dataskill-ui-craft/example.md) |
+| [Validate a startup idea](skills/dataskill-startup-validation/SKILL.md) | `dataskill-startup-validation` | [Demo](skills/dataskill-startup-validation/example.md) |
+| [Map pre-launch legal issues in Vietnam](skills/dataskill-startup-legal-vn/SKILL.md) | `dataskill-startup-legal-vn` | [Demo](skills/dataskill-startup-legal-vn/example.md) |
+| [Review startup data flows in Vietnam](skills/dataskill-startup-data-vn/SKILL.md) | `dataskill-startup-data-vn` | [Demo](skills/dataskill-startup-data-vn/example.md) |
+| [Plan runway and growth](skills/dataskill-startup-growth/SKILL.md) | `dataskill-startup-growth` | [Demo](skills/dataskill-startup-growth/example.md) |
+
+[Startup pack](packs/startup.json) · [Slides and UI](packs/slide-ui.json) · [Sample slides](examples/slide-studio.pptx)
+
+Startup skills help prepare questions for qualified advisers. Verify current law before acting.
 
 ## Install one skill
 
@@ -81,11 +91,14 @@ Use a compatible PowerPoint slide show for playback. In the CSV skill directory 
 
 ## Development
 
-[Eight packs](packs/) are suggested sets, not installers. [Catalog](catalog/skills.json) lists intended agent targets. Installation checks do not verify agent behavior. Only original skills ship here. Keep external sources and licences separate.
+[Ten packs](packs/) are suggested sets, not installers. [Catalog](catalog/skills.json) lists intended agent targets. Installation checks do not verify agent behavior. Only original skills ship here. Keep external sources and licences separate.
 
 Run these checks from the repository root in a Python environment.
 
 ```bash
+venv_dir=$(mktemp -d)
+python3 -m venv "$venv_dir"
+source "$venv_dir/bin/activate"
 python -m pip install -r skills/dataskill-morph/requirements.txt
 python -B tools/check.py
 ```
