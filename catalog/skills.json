@@ -871,5 +871,185 @@
     "validation": "example-provided",
     "example": "Giỏ hàng cho nhập số nguyên từ 1 đến 10.",
     "expected": "Thử 1, 5, 10 hợp lệ và 0, 11, 1.5 không hợp lệ. Trạng thái chưa chạy."
+  },
+  {
+    "name": "dataskill-slide-studio",
+    "title": {
+      "vi": "Thiết kế slide kể chuyện",
+      "en": "Build an editable slide narrative"
+    },
+    "industries": [
+      "creative",
+      "office",
+      "education"
+    ],
+    "keywords": [
+      "làm slide thuyết trình",
+      "tạo slide powerpoint",
+      "pitch deck",
+      "presentation slides"
+    ],
+    "path": "skills/dataskill-slide-studio",
+    "version": "1.0.0",
+    "source": "original",
+    "license": "MIT",
+    "targets": [
+      "antigravity",
+      "claude-code",
+      "codex"
+    ],
+    "example": "Làm 6 slide xin duyệt thử nghiệm 2 tuần với 10 cửa hàng. Chưa có số doanh thu.",
+    "exampleEn": "Build six slides for a two-week pilot in ten stores. No revenue data yet.",
+    "expected": "Slide 5 · Đo thời gian xử lý trước và sau, chốt tiêu chí dừng trước thử nghiệm. Không tự điền doanh thu."
+  },
+  {
+    "name": "dataskill-ui-craft",
+    "title": {
+      "vi": "Thiết kế UI có bản sắc",
+      "en": "Design a distinctive interface"
+    },
+    "industries": [
+      "creative",
+      "tech"
+    ],
+    "keywords": [
+      "ui không giống ai",
+      "thiết kế web có gu",
+      "redesign UI",
+      "design system"
+    ],
+    "path": "skills/dataskill-ui-craft",
+    "version": "1.0.0",
+    "source": "original",
+    "license": "MIT",
+    "targets": [
+      "antigravity",
+      "claude-code",
+      "codex"
+    ],
+    "example": "Thiết kế lại trang danh mục 400 mục để người mới lọc theo nghề trên điện thoại.",
+    "exampleEn": "Redesign a 400-item mobile directory for first-time visitors.",
+    "expected": "Đưa bộ lọc nghề lên trên danh sách, giữ nhãn đang lọc và nút bỏ chọn. Đo số chạm từ mở trang đến xem chi tiết."
+  },
+  {
+    "name": "dataskill-startup-validation",
+    "title": {
+      "vi": "Kiểm chứng ý tưởng khởi nghiệp",
+      "en": "Validate a startup idea"
+    },
+    "industries": [
+      "startup",
+      "research",
+      "sales"
+    ],
+    "keywords": [
+      "khởi nghiệp từ đầu",
+      "startup idea",
+      "kiểm chứng nhu cầu",
+      "mvp"
+    ],
+    "path": "skills/dataskill-startup-validation",
+    "version": "1.0.0",
+    "source": "original",
+    "license": "MIT",
+    "targets": [
+      "antigravity",
+      "claude-code",
+      "codex"
+    ],
+    "example": "Kiểm chứng dịch vụ đặt lịch cho salon với ngân sách 2 triệu trong 14 ngày.",
+    "exampleEn": "Test salon scheduling demand in 14 days on VND 2 million.",
+    "expected": "Giả thuyết thử nghiệm, 3/10 chủ salon tự đặt lịch lần hai. Đây là ngưỡng đề xuất cần duyệt, chưa phải quan sát."
+  },
+  {
+    "name": "dataskill-startup-legal-vn",
+    "title": {
+      "vi": "Rà soát pháp lý trước khi ra mắt",
+      "en": "Map pre-launch legal issues in Vietnam"
+    },
+    "industries": [
+      "startup",
+      "legal",
+      "management"
+    ],
+    "keywords": [
+      "pháp lý startup",
+      "đăng ký doanh nghiệp",
+      "giấy phép kinh doanh",
+      "founder agreement"
+    ],
+    "path": "skills/dataskill-startup-legal-vn",
+    "version": "1.0.0",
+    "source": "original",
+    "license": "MIT",
+    "targets": [
+      "antigravity",
+      "claude-code",
+      "codex"
+    ],
+    "example": "Hai người lập SaaS tại Việt Nam, một người góp mã nguồn. Cần kiểm tra gì trước khi bán?",
+    "exampleEn": "Two founders in Vietnam contribute cash and code. What should they verify before selling?",
+    "expected": "Mã viết tại công ty cũ → kiểm tra hợp đồng và lịch sử commit đã che thông tin → chưa đưa vào bản thương mại trước khi làm rõ quyền."
+  },
+  {
+    "name": "dataskill-startup-data-vn",
+    "title": {
+      "vi": "Kiểm tra dữ liệu và dịch vụ AI",
+      "en": "Review startup data flows in Vietnam"
+    },
+    "industries": [
+      "startup",
+      "legal",
+      "tech"
+    ],
+    "keywords": [
+      "bảo vệ dữ liệu cá nhân",
+      "data mapping",
+      "privacy review",
+      "dữ liệu khách hàng"
+    ],
+    "path": "skills/dataskill-startup-data-vn",
+    "version": "1.0.0",
+    "source": "original",
+    "license": "MIT",
+    "targets": [
+      "antigravity",
+      "claude-code",
+      "codex"
+    ],
+    "example": "SaaS gửi nội dung chat khách hàng sang dịch vụ AI nước ngoài. Lập bản đồ rủi ro.",
+    "exampleEn": "Map risks when sending support chats to an overseas AI provider.",
+    "expected": "Email trong tin nhắn → không cần cho phân loại → thay bằng mã tạm trước khi gửi → kiểm tra cả log và bản sao lưu."
+  },
+  {
+    "name": "dataskill-startup-growth",
+    "title": {
+      "vi": "Quản trị dòng tiền và mở rộng",
+      "en": "Plan runway and growth"
+    },
+    "industries": [
+      "startup",
+      "finance",
+      "management"
+    ],
+    "keywords": [
+      "startup tăng trưởng",
+      "runway",
+      "burn rate",
+      "gọi vốn",
+      "unit economics"
+    ],
+    "path": "skills/dataskill-startup-growth",
+    "version": "1.0.0",
+    "source": "original",
+    "license": "MIT",
+    "targets": [
+      "antigravity",
+      "claude-code",
+      "codex"
+    ],
+    "example": "Có 600 triệu tiền mặt. Thu 80 triệu, chi 140 triệu mỗi tháng. Khi nào nên tuyển?",
+    "exampleEn": "Cash is VND 600m, monthly receipts 80m and payments 140m. When could we hire?",
+    "expected": "Burn 60 triệu/tháng. Runway tĩnh 10 tháng nếu dòng tiền giữ nguyên và chưa trừ dự phòng. Thiếu ngày thu nên chưa chốt thời điểm tuyển."
   }
 ]

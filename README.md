@@ -2,7 +2,7 @@
 
 [English](README.en.md) · [Website](https://dataskill.cloud.run/) · [Đóng góp](CONTRIBUTING.md) · [MIT](LICENSE)
 
-30 skill Việt – Anh cho 8 bộ công việc. Chọn một ví dụ, kiểm tra nguồn và cài trong thư mục dự án.
+36 skill trong 10 bộ công việc. Chọn một ví dụ, kiểm tra nguồn và cài trong thư mục dự án.
 
 | Công việc | Tên cài đặt | Thử ngay |
 |---|---|---|
@@ -36,6 +36,16 @@
 | [Phân tích phản hồi khảo sát](skills/dataskill-survey/SKILL.md) | `dataskill-survey` | [Demo](skills/dataskill-survey/example.md) |
 | [Rà soát trang giới thiệu](skills/dataskill-landing-review/SKILL.md) | `dataskill-landing-review` | [Demo](skills/dataskill-landing-review/example.md) |
 | [Viết kịch bản nghiệm thu](skills/dataskill-acceptance/SKILL.md) | `dataskill-acceptance` | [Demo](skills/dataskill-acceptance/example.md) |
+| [Thiết kế slide kể chuyện](skills/dataskill-slide-studio/SKILL.md) | `dataskill-slide-studio` | [Demo](skills/dataskill-slide-studio/example.md) |
+| [Thiết kế UI có bản sắc](skills/dataskill-ui-craft/SKILL.md) | `dataskill-ui-craft` | [Demo](skills/dataskill-ui-craft/example.md) |
+| [Kiểm chứng ý tưởng khởi nghiệp](skills/dataskill-startup-validation/SKILL.md) | `dataskill-startup-validation` | [Demo](skills/dataskill-startup-validation/example.md) |
+| [Rà soát pháp lý trước khi ra mắt](skills/dataskill-startup-legal-vn/SKILL.md) | `dataskill-startup-legal-vn` | [Demo](skills/dataskill-startup-legal-vn/example.md) |
+| [Kiểm tra dữ liệu và dịch vụ AI](skills/dataskill-startup-data-vn/SKILL.md) | `dataskill-startup-data-vn` | [Demo](skills/dataskill-startup-data-vn/example.md) |
+| [Quản trị dòng tiền và mở rộng](skills/dataskill-startup-growth/SKILL.md) | `dataskill-startup-growth` | [Demo](skills/dataskill-startup-growth/example.md) |
+
+[Bộ khởi nghiệp](packs/startup.json) · [Slide và UI](packs/slide-ui.json) · [PowerPoint mẫu](examples/slide-studio.pptx)
+
+Các skill khởi nghiệp hỗ trợ chuẩn bị hồ sơ và câu hỏi cho chuyên gia. Hãy xác minh pháp luật hiện hành trước khi ra quyết định.
 
 ## Cài một skill
 
@@ -85,11 +95,14 @@ Trình chiếu trong PowerPoint tương thích để xem hiệu ứng. Bản xem
 
 ## Dành cho người phát triển
 
-Tám [bộ gợi ý](packs/) là danh sách chọn skill, không tự cài. [Danh mục](catalog/skills.json) dùng đường dẫn tương đối. Trường targets ghi công cụ hướng đến. Kiểm tra cài đặt không đảm bảo chất lượng câu trả lời của mọi mô hình. Kho hiện chỉ chứa DataSkill Originals. Skill bên ngoài cần giữ nguồn và giấy phép riêng.
+Mười [bộ gợi ý](packs/) là danh sách chọn skill, không tự cài. [Danh mục](catalog/skills.json) dùng đường dẫn tương đối. Trường targets ghi công cụ hướng đến. Kiểm tra cài đặt không đảm bảo chất lượng câu trả lời của mọi mô hình. Kho hiện chỉ chứa DataSkill Originals. Skill bên ngoài cần giữ nguồn và giấy phép riêng.
 
 Chạy tại gốc kho trong môi trường Python riêng để kiểm tra cấu trúc, CSV và chuyển cảnh XML.
 
 ```bash
+venv_dir=$(mktemp -d)
+python3 -m venv "$venv_dir"
+source "$venv_dir/bin/activate"
 python -m pip install -r skills/dataskill-morph/requirements.txt
 python -B tools/check.py
 ```
