@@ -1,37 +1,40 @@
 # DataSkill
 
-**Free AI skills for everyday work in Vietnamese**
+**Free, open-source AI skills for Vietnamese teams and professionals.**
 
-[Visit DataSkill](https://dataskill.cloud.run/) · [All skills](skills/) · [Recent changes](https://github.com/DataSkillVN/skills/commits/main/) · [Tiếng Việt](README.md)
+[Tiếng Việt](README.md) · [Website](https://dataskill.cloud.run/) · [Browse by field](catalog/industries.md) · [Recent changes](https://github.com/DataSkillVN/skills/commits/main/)
 
-DataSkill gives your AI assistant reusable instructions for tasks like writing reports, planning lessons and checking spreadsheets. Each skill includes an example so you can inspect the expected result before installing it.
+Explore the library by professional field. Each skill includes instructions and a worked example. Review both before installing it in Antigravity, Claude Code or Codex.
 
-## Try it with meeting notes
+<!-- catalog:start -->
 
-> Use `dataskill-meeting-minutes` to summarize these notes. [01] Lan agreed to send the draft on Friday. [02] Minh proposed a budget increase. Approval is pending.
+**36 skills** across **15 fields**
 
-| Item | Status | Owner | Due |
-|---|---|---|---|
-| [01] Send the draft | Agreed | Lan | Friday, date unspecified |
-| [02] Increase the budget | Awaiting approval | Unassigned | Not set |
+## Supported fields
 
-Minh proposed the change. The notes do not assign the budget adjustment to him. [See how the skill handles missing details](skills/dataskill-meeting-minutes/SKILL.md).
+Select a field to browse its skills. A skill may appear in several fields.
 
-## Find a task
+| [Education](catalog/industries.md#education) · 7 | [Information technology](catalog/industries.md#tech) · 4 | [Data analytics](catalog/industries.md#data) · 4 |
+|---|---|---|
+| [Research](catalog/industries.md#research) · 2 | [Design and creative](catalog/industries.md#creative) · 4 | [Marketing and communications](catalog/industries.md#marketing) · 7 |
+| [Sales](catalog/industries.md#sales) · 9 | [Customer support](catalog/industries.md#support) · 7 | [Finance and accounting](catalog/industries.md#finance) · 4 |
+| [Human resources](catalog/industries.md#hr) · 2 | [Legal](catalog/industries.md#legal) · 2 | [Management](catalog/industries.md#management) · 9 |
+| [Office administration](catalog/industries.md#office) · 9 | [Logistics](catalog/industries.md#logistics) · 1 | [Startups](catalog/industries.md#startup) · 4 |
 
-Open any example to see the input and expected output.
+## Recently added
 
-| Area | Examples |
+| Skill | Fields |
 |---|---|
-| Office work | [Meeting minutes](skills/dataskill-meeting-minutes/example.md) · [Email](skills/dataskill-email/example.md) · [Weekly report](skills/dataskill-weekly-report/example.md) |
-| Teaching | [Lesson plan](skills/dataskill-lesson-planner/example.md) · [Worksheet](skills/dataskill-worksheet/example.md) · [Rubric](skills/dataskill-rubric/example.md) |
-| Sales and support | [Quote](skills/dataskill-quote/example.md) · [Follow-up](skills/dataskill-sales-followup/example.md) · [Complaints](skills/dataskill-complaint-handler/example.md) |
-| Marketing | [Content calendar](skills/dataskill-content-calendar/example.md) · [Video script](skills/dataskill-short-video/example.md) · [Campaign review](skills/dataskill-campaign-review/example.md) |
-| Data and operations | [CSV audit](skills/dataskill-csv-audit/example.md) · [Reconciliation](skills/dataskill-reconcile/example.md) · [Inventory](skills/dataskill-inventory/example.md) |
-| Design | [Slide storytelling](skills/dataskill-slide-studio/example.md) · [PowerPoint Morph](skills/dataskill-morph/example.md) · [Interface design](skills/dataskill-ui-craft/example.md) |
-| Starting a business | [Idea validation](skills/dataskill-startup-validation/example.md) · [Vietnam registration](skills/dataskill-startup-legal-vn/example.md) · [Cash flow](skills/dataskill-startup-growth/example.md) |
+| [Build an editable slide narrative](skills/dataskill-slide-studio/SKILL.md) | Design and creative, Office administration, Education |
+| [Review startup data flows in Vietnam](skills/dataskill-startup-data-vn/SKILL.md) | Startups, Legal, Information technology |
+| [Plan runway and growth](skills/dataskill-startup-growth/SKILL.md) | Startups, Finance and accounting, Management |
+| [Prepare Vietnam business registration and launch checks](skills/dataskill-startup-legal-vn/SKILL.md) | Startups, Legal, Management |
+| [Validate a startup idea](skills/dataskill-startup-validation/SKILL.md) | Startups, Research, Sales |
+| [Design a distinctive interface](skills/dataskill-ui-craft/SKILL.md) | Design and creative, Information technology |
 
-[Browse the library](skills/) · [Task packs](packs/) · [Morph video](examples/DataSkill-Morph-10.mp4)
+[All skills](skills/) · [Skill packs](packs/)
+
+<!-- catalog:end -->
 
 ## Install your first skill
 
@@ -74,13 +77,13 @@ Select **Code → Download ZIP**, extract the archive and copy the entire skill 
 
 </details>
 
-Reopen your project if needed, check that your tool lists the skill and try the meeting example above with sample data.
+Reopen your project if needed, check that your tool lists the skill and try the [included example](skills/dataskill-meeting-minutes/example.md) with sample data.
 
 ## Updates and contributions
 
 DataSkill is under active development. [Commit history](https://github.com/DataSkillVN/skills/commits/main/) tracks changes. Local copies need manual updates. Back up your edits before replacing them.
 
-Have a recurring task? [Suggest a skill](https://github.com/DataSkillVN/skills/issues/new) with anonymized input and your desired result. [Report sensitive issues privately](SECURITY.md).
+[Suggest a skill](https://github.com/DataSkillVN/skills/issues/new) with anonymized input and your desired result. [Report sensitive issues privately](SECURITY.md).
 
 ## Technical resources
 

@@ -1,37 +1,40 @@
 # DataSkill
 
-**Thư viện skill AI miễn phí cho người dùng Việt Nam**
+**Thư viện skill AI miễn phí, mã nguồn mở cho cộng đồng Việt Nam.**
 
-[Khám phá DataSkill](https://dataskill.cloud.run/) · [Tất cả skill](skills/) · [Cập nhật gần đây](https://github.com/DataSkillVN/skills/commits/main/) · [English](README.en.md)
+[Website](https://dataskill.cloud.run/) · [Tra cứu theo ngành](catalog/industries.md) · [Lịch sử cập nhật](https://github.com/DataSkillVN/skills/commits/main/) · [English](README.en.md)
 
-Bạn thường xuyên phải giải thích lại cho AI cách làm một báo cáo, soạn giáo án hay kiểm tra bảng dữ liệu? Mỗi skill trong DataSkill lưu sẵn các bước làm, tiêu chí kiểm tra và ví dụ đầu ra. Lần sau, bạn chỉ cần gọi tên skill và cung cấp dữ liệu cho công việc mới.
+Chọn lĩnh vực của bạn để tìm các skill phù hợp. Mỗi skill có hướng dẫn và ví dụ đầu ra để bạn xem trước khi cài vào Antigravity, Claude Code hoặc Codex.
 
-## Thử với một cuộc họp
+<!-- catalog:start -->
 
-> Dùng `dataskill-meeting-minutes` để tổng hợp ghi chú sau. [01] Lan nhận gửi bản mẫu vào thứ Sáu. [02] Minh đề nghị tăng ngân sách, cả nhóm chưa duyệt.
+**36 skill** thuộc **15 ngành và lĩnh vực**
 
-| Nội dung | Trạng thái | Người phụ trách | Thời hạn |
-|---|---|---|---|
-| [01] Gửi bản mẫu | Đã thống nhất | Lan | Thứ Sáu, chưa rõ ngày |
-| [02] Tăng ngân sách | Chờ duyệt | Chưa phân công | Chưa chốt |
+## Ngành và lĩnh vực được hỗ trợ
 
-Minh là người đề xuất. Ghi chú chưa giao cho Minh việc điều chỉnh ngân sách. [Xem cách skill xử lý thông tin còn thiếu](skills/dataskill-meeting-minutes/SKILL.md).
+Chọn một lĩnh vực để xem các skill tương ứng. Một skill có thể thuộc nhiều lĩnh vực.
 
-## Chọn việc bạn muốn làm
+| [Giáo dục và đào tạo](catalog/industries.md#education) · 7 | [Công nghệ thông tin](catalog/industries.md#tech) · 4 | [Phân tích dữ liệu](catalog/industries.md#data) · 4 |
+|---|---|---|
+| [Nghiên cứu](catalog/industries.md#research) · 2 | [Thiết kế và sáng tạo](catalog/industries.md#creative) · 4 | [Marketing và truyền thông](catalog/industries.md#marketing) · 7 |
+| [Kinh doanh và bán hàng](catalog/industries.md#sales) · 9 | [Chăm sóc khách hàng](catalog/industries.md#support) · 7 | [Tài chính và kế toán](catalog/industries.md#finance) · 4 |
+| [Nhân sự](catalog/industries.md#hr) · 2 | [Pháp lý](catalog/industries.md#legal) · 2 | [Quản trị và điều hành](catalog/industries.md#management) · 9 |
+| [Hành chính văn phòng](catalog/industries.md#office) · 9 | [Kho vận và logistics](catalog/industries.md#logistics) · 1 | [Khởi nghiệp](catalog/industries.md#startup) · 4 |
 
-Mở một ví dụ để xem đề bài và kết quả mẫu.
+## Skill mới nhất
 
-| Lĩnh vực | Ví dụ thực hành |
+| Tên skill | Lĩnh vực |
 |---|---|
-| Công việc văn phòng | [Biên bản họp](skills/dataskill-meeting-minutes/example.md) · [Email](skills/dataskill-email/example.md) · [Báo cáo tuần](skills/dataskill-weekly-report/example.md) |
-| Giảng dạy | [Giáo án](skills/dataskill-lesson-planner/example.md) · [Phiếu học tập](skills/dataskill-worksheet/example.md) · [Tiêu chí chấm](skills/dataskill-rubric/example.md) |
-| Bán hàng và hỗ trợ | [Báo giá](skills/dataskill-quote/example.md) · [Nhắc khách sau tư vấn](skills/dataskill-sales-followup/example.md) · [Xử lý khiếu nại](skills/dataskill-complaint-handler/example.md) |
-| Truyền thông | [Lịch nội dung](skills/dataskill-content-calendar/example.md) · [Kịch bản video](skills/dataskill-short-video/example.md) · [Đánh giá chiến dịch](skills/dataskill-campaign-review/example.md) |
-| Dữ liệu và vận hành | [Kiểm tra CSV](skills/dataskill-csv-audit/example.md) · [Đối chiếu công nợ](skills/dataskill-reconcile/example.md) · [Kiểm kê](skills/dataskill-inventory/example.md) |
-| Thiết kế | [Kể chuyện bằng slide](skills/dataskill-slide-studio/example.md) · [PowerPoint Morph](skills/dataskill-morph/example.md) · [Thiết kế giao diện](skills/dataskill-ui-craft/example.md) |
-| Khởi nghiệp | [Kiểm chứng ý tưởng](skills/dataskill-startup-validation/example.md) · [Hồ sơ kinh doanh tại Việt Nam](skills/dataskill-startup-legal-vn/example.md) · [Dòng tiền](skills/dataskill-startup-growth/example.md) |
+| [Thiết kế slide kể chuyện](skills/dataskill-slide-studio/SKILL.md) | Thiết kế và sáng tạo, Hành chính văn phòng, Giáo dục và đào tạo |
+| [Kiểm tra dữ liệu và dịch vụ AI](skills/dataskill-startup-data-vn/SKILL.md) | Khởi nghiệp, Pháp lý, Công nghệ thông tin |
+| [Quản trị dòng tiền và mở rộng](skills/dataskill-startup-growth/SKILL.md) | Khởi nghiệp, Tài chính và kế toán, Quản trị và điều hành |
+| [Lập hồ sơ hộ kinh doanh và thành lập doanh nghiệp](skills/dataskill-startup-legal-vn/SKILL.md) | Khởi nghiệp, Pháp lý, Quản trị và điều hành |
+| [Kiểm chứng ý tưởng khởi nghiệp](skills/dataskill-startup-validation/SKILL.md) | Khởi nghiệp, Nghiên cứu, Kinh doanh và bán hàng |
+| [Thiết kế UI có bản sắc](skills/dataskill-ui-craft/SKILL.md) | Thiết kế và sáng tạo, Công nghệ thông tin |
 
-[Xem toàn bộ thư viện](skills/) · [Các bộ skill theo công việc](packs/) · [Video minh họa Morph](examples/DataSkill-Morph-10.mp4)
+[Xem tất cả skill](skills/) · [Bộ skill theo chủ đề](packs/)
+
+<!-- catalog:end -->
 
 ## Cài skill đầu tiên
 
@@ -74,13 +77,13 @@ Chọn **Code → Download ZIP**, giải nén rồi chép nguyên thư mục ski
 
 </details>
 
-Mở lại dự án nếu cần, kiểm tra tên skill trong công cụ rồi thử với ghi chú ở đầu trang. Dùng dữ liệu giả trước khi áp dụng vào tài liệu thật.
+Mở lại dự án nếu cần, kiểm tra tên skill trong công cụ rồi thử với [ví dụ đi kèm](skills/dataskill-meeting-minutes/example.md). Dùng dữ liệu giả trước khi áp dụng vào tài liệu thật.
 
 ## Theo dõi cập nhật và góp ý
 
 DataSkill được phát triển liên tục. [Lịch sử cập nhật](https://github.com/DataSkillVN/skills/commits/main/) ghi lại từng thay đổi. Bản đã chép vào dự án cần được cập nhật thủ công. Hãy sao lưu phần bạn đã chỉnh trước khi thay thế.
 
-Bạn có một việc lặp lại mỗi tuần? [Đề xuất skill](https://github.com/DataSkillVN/skills/issues/new) kèm một ví dụ đầu vào đã ẩn danh và kết quả bạn muốn nhận. Với vấn đề nhạy cảm, hãy [báo riêng](SECURITY.md).
+[Đề xuất skill](https://github.com/DataSkillVN/skills/issues/new) kèm một ví dụ đầu vào đã ẩn danh và kết quả bạn muốn nhận. Với vấn đề nhạy cảm, hãy [báo riêng](SECURITY.md).
 
 ## Tài liệu kỹ thuật
 
