@@ -39,7 +39,7 @@
 | [Thiết kế slide kể chuyện](skills/dataskill-slide-studio/SKILL.md) | `dataskill-slide-studio` | [Demo](skills/dataskill-slide-studio/example.md) |
 | [Thiết kế UI có bản sắc](skills/dataskill-ui-craft/SKILL.md) | `dataskill-ui-craft` | [Demo](skills/dataskill-ui-craft/example.md) |
 | [Kiểm chứng ý tưởng khởi nghiệp](skills/dataskill-startup-validation/SKILL.md) | `dataskill-startup-validation` | [Demo](skills/dataskill-startup-validation/example.md) |
-| [Rà soát pháp lý trước khi ra mắt](skills/dataskill-startup-legal-vn/SKILL.md) | `dataskill-startup-legal-vn` | [Demo](skills/dataskill-startup-legal-vn/example.md) |
+| [Lập hồ sơ hộ kinh doanh và thành lập doanh nghiệp](skills/dataskill-startup-legal-vn/SKILL.md) | `dataskill-startup-legal-vn` | [Demo](skills/dataskill-startup-legal-vn/example.md) |
 | [Kiểm tra dữ liệu và dịch vụ AI](skills/dataskill-startup-data-vn/SKILL.md) | `dataskill-startup-data-vn` | [Demo](skills/dataskill-startup-data-vn/example.md) |
 | [Quản trị dòng tiền và mở rộng](skills/dataskill-startup-growth/SKILL.md) | `dataskill-startup-growth` | [Demo](skills/dataskill-startup-growth/example.md) |
 
