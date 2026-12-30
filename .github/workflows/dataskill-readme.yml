@@ -1,0 +1,55 @@
+name: Propose DataSkill README updates
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: dataskill-readme-proposal
+  cancel-in-progress: false
+
+jobs:
+  propose:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write
+      pull-requests: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Build documentation
+        run: python3 tools/update_readme.py
+      - name: Open or refresh the review branch
+        env:
+          GH_TOKEN: ${{ github.token }}
+          BRANCH: bot/dataskill-readme
+        run: |
+          set -euo pipefail
+          gh auth setup-git
+          git add -- README.md README.en.md catalog/industries.md
+          if git diff --cached --quiet; then
+            echo "Already up to date. No new proposal."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          remote=$(git ls-remote origin "refs/heads/$BRANCH" | cut -f1)
+          if [ -n "$remote" ]; then
+            git fetch origin "refs/heads/$BRANCH"
+            test "$(git rev-parse FETCH_HEAD)" = "$remote"
+            test "$(git show -s --format=%ae FETCH_HEAD)" = "41898282+github-actions[bot]@users.noreply.github.com"
+          fi
+          git commit -m "docs: refresh DataSkill catalog"
+          git push --force-with-lease="refs/heads/$BRANCH:$remote" origin "HEAD:refs/heads/$BRANCH"
+          if [ -z "$(gh pr list --base main --head "$BRANCH" --state open --json number --jq '.[].number')" ]; then
+            echo "[Review changes](https://github.com/$GITHUB_REPOSITORY/compare/main...$BRANCH?expand=1)" >> "$GITHUB_STEP_SUMMARY"
+            gh pr create --base main --head "$BRANCH" --title "docs: Cập nhật thư viện DataSkill" --body "Số lượng, lĩnh vực và skill mới được tổng hợp từ kho. Vui lòng kiểm tra trước khi gộp."
+          fi
