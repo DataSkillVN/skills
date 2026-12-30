@@ -1,0 +1,62 @@
+<!doctype html><html lang="vi"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DataSkill · Hồ sơ kinh doanh</title>
+<style>
+*{box-sizing:border-box}body{margin:auto;max-width:1240px;padding:24px;background:#f5f4ef;color:#163b36;font:16px/1.55 system-ui}header,aside,main,details{border:1px solid #d7ded9;background:white;border-radius:18px;padding:22px}header{background:#103f39;color:white;margin-bottom:18px}b,summary{font-weight:700}header b{color:#efce86;letter-spacing:2px;font-size:13px}h1,h2,p{margin:6px 0 12px}h1{line-height:1.2}section{display:grid;grid-template-columns:320px 1fr;gap:18px;align-items:start}label{display:block;margin:10px 0;font-size:14px;font-weight:550}input:not([type=checkbox]),select{display:block;width:100%;padding:9px;border:1px solid #bacbc5;border-radius:7px;margin-top:4px;font:inherit;background:white;color:inherit}button{background:#126257;color:white;border:0;border-radius:8px;padding:11px 15px;cursor:pointer;font-weight:bold;margin:4px}button+button{background:#e5f0ec;color:#154940}a{color:#085c53}article{background:#fff2da;padding:12px 16px;border-radius:10px;margin:12px 0;color:#763e14}small{display:block;font-weight:400}main{min-width:0;overflow-wrap:anywhere}main label{border-bottom:1px solid #dae3de;padding:9px 0;margin:0;display:flex;gap:9px;align-items:start;font-size:16px}input[type=checkbox]{width:18px;height:18px;accent-color:#126257;flex:none}main label:has(:checked){color:#51675e;background:#f1f6ee}h3{font-size:13px;color:#90642d;text-transform:uppercase;letter-spacing:1px;margin:19px 0 3px}details{margin:16px 0}summary{cursor:pointer}pre{white-space:pre-wrap;font:inherit;overflow-wrap:anywhere}nav{display:flex;flex-wrap:wrap;gap:10px}nav a{font-size:14px;background:#eff5f3;padding:5px 10px;border-radius:7px}
+@media(max-width:760px){section{display:block}body{padding:10px}main,aside,header{padding:16px}main{margin-top:10px}}
+@media print{body{padding:0;background:white;font-size:12px}aside,button,details,nav,header p{display:none}section{display:block}header,main{padding:0;border:none;color:black;background:white}main label{break-inside:avoid;font-size:13px}h3{break-after:avoid}}
+</style>
+<header><b>DATASKILL / KHỞI NGHIỆP</b><h1>Chuẩn bị hồ sơ kinh doanh</h1><p>Điền thông tin tổng hợp, đánh dấu từng việc rồi xuất bảng theo dõi. Dữ liệu chỉ ở trang này và mất khi tải lại. Không nhập số định danh.</p></header>
+<section><aside><form id="form">
+<label>Loại hình<select name="type"></select></label>
+<label>Tỉnh và xã/phường<input name="place" placeholder="Ví dụ: phường Phú Lợi, TP.HCM"></label>
+<label>Hoạt động chính<input name="work" placeholder="Ví dụ: sản xuất phần mềm"></label>
+<label>Ngày dự kiến nộp<input name="date" type="date"></label>
+<label>Số bên tham gia<input name="count" type="number" min="1" step="1"></label>
+<div id="house"><label><input name="family" type="checkbox"> Cùng hộ gia đình</label><label>Doanh thu thực tế 2026 (đồng)<input name="sales" inputmode="numeric"></label></div>
+<div id="capital"><label>Vốn điều lệ (đồng)<input name="total" inputmode="numeric"></label><label>Góp từng bên (đồng)<input name="parts" placeholder="60000000,40000000"></label><small>Ngăn cách bằng dấu phẩy, không tách hàng nghìn.</small></div>
+<label>Mức kiểm tra ngành<select name="regulated"><option>Chưa xác minh</option><option>Có điều kiện cần xử lý</option><option value="checked">Đã có kết quả đối chiếu</option></select></label>
+<label>Kênh bán<select name="web"><option value="none">Trực tiếp tại cơ sở</option><option value="own">Web riêng có đặt hàng</option><option value="market">Vận hành sàn trung gian</option><option value="seller">Bán trên sàn khác</option></select></label>
+<label>Người nộp<select name="proxy"><option value="self">Tự nộp</option><option value="person">Ủy quyền cá nhân</option><option value="org">Tổ chức dịch vụ</option></select></label>
+<label>Phương thức<select name="channel"><option value="online">Trực tuyến</option><option>Trực tiếp hoặc bưu chính</option></select></label>
+<label><input type="checkbox" name="org"> Có tổ chức góp vốn</label>
+<label><input type="checkbox" name="foreign"> Yếu tố đầu tư nước ngoài</label>
+<label><input type="checkbox" name="convert"> Chuyển đổi từ hộ</label>
+<label><input type="checkbox" name="ip"> Góp tài sản hoặc mã nguồn</label>
+<label><input type="checkbox" name="staff"> Thuê lao động</label>
+<label>Ngày ra thông báo yêu cầu sửa<input type="date" name="notice"></label>
+<label>Ngày cấp giấy<input type="date" name="issued"></label>
+<small>Đổi dữ liệu sẽ đặt lại dấu tích. Xuất CSV trước khi sửa.</small>
+<button type="submit">Xem danh sách ↓</button><button type="reset">Xóa dữ liệu</button></form></aside>
+<main id="result"><small>BẢN LÀM VIỆC · Mốc tài liệu 30/12/2026 · Chưa xác minh trực tuyến</small><h2 id="title"></h2><p id="context"></p><nav id="go"></nav><article id="risk"></article>
+<button id="save">Tải CSV</button><button id="printPage">In / Lưu PDF</button><b id="progress"></b>
+<div id="list"></div><p>Mốc cộng ngày chưa điều chỉnh ngày nghỉ hoặc ngoại lệ. Dấu tích do bạn tự đánh giá. Danh sách này không thay thế biểu mẫu, kết luận pháp lý hoặc giấy phép.</p></main></section>
+<details><summary>Sổ tay theo từng bước</summary><pre id="guide"></pre></details><details><summary>Văn bản và cổng thủ tục</summary><nav id="sources"></nav></details>
+<script>
+/*PLAN*/
+const src=/*SRC*/,guide=/*GUIDE*/;
+const el=id=>document.getElementById(id),form=el('form'),type=form.elements.type;
+el('guide').textContent=guide;
+for(const [id,v] of Object.entries(models))type.add(new Option(v[0],id));
+function link(root,k){const a=document.createElement('a');a.href=src[k][1];a.textContent=src[k][0]+' ↗';a.target='_blank';a.rel='noopener noreferrer';el(root).append(a)}
+Object.keys(src).forEach(k=>link('sources',k));
+function render(){
+ const p=Object.fromEntries(new FormData(form)),k=p.type;
+ el('house').hidden=k!=='mauh';el('capital').hidden=['one','mauh'].includes(k);
+ el('title').textContent=models[k][0];el('context').textContent=[p.place,p.work,p.date].filter(Boolean).join(' · ');
+ el('go').replaceChildren();[k,'dvc','ng',k==='mauh'?'f':'fm'].forEach(x=>link('go',x));
+ const {rows,risk}=plan(p);
+ el('risk').replaceChildren();
+ for(const msg of risk.concat(['Tra lại thủ tục, hiệu lực và phí ở địa phương trước khi ký.'])){const d=document.createElement('div');d.textContent='• '+msg;el('risk').append(d)}
+ const list=el('list');list.replaceChildren();let last;
+ const boxes=rows.map(([phase,item,owner,proof,ref])=>{
+ if(phase!==last){let h=document.createElement('h3');h.textContent=last=phase;list.append(h)}
+ let l=document.createElement('label'),c=document.createElement('input'),t=document.createElement('span'),s=document.createElement('small');
+ c.type='checkbox';t.textContent=item;s.textContent=[owner,proof,ref].join(' · ');t.append(s);l.append(c,t);list.append(l);return c});
+ const update=()=>el('progress').textContent=' '+boxes.filter(c=>c.checked).length+' / '+rows.length;
+ list.onchange=update;update();
+ el('save').onclick=()=>{
+ const data=[['Mốc','Việc','Phụ trách','Bằng chứng','Tham chiếu','Trạng thái'],['Bản nháp',models[k][0],p.place,p.work,p.date,'Chưa xác minh'],...risk.map(x=>['Kiểm tra',x,'','','','Chờ']),...rows.map((r,i)=>[...r,boxes[i].checked?'Đã đánh dấu':'Cần làm'])];
+ const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([csv(data)],{type:'text/csv;charset=utf-8'}));a.download='DataSkill-'+k+'.csv';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1500)};
+}
+el("printPage").onclick=()=>window.print();form.oninput=render;form.onreset=()=>setTimeout(render);form.onsubmit=e=>{e.preventDefault();el('result').scrollIntoView()};render();
+</script></html>

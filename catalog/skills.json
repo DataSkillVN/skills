@@ -964,8 +964,8 @@
   {
     "name": "dataskill-startup-legal-vn",
     "title": {
-      "vi": "Rà soát pháp lý trước khi ra mắt",
-      "en": "Map pre-launch legal issues in Vietnam"
+      "vi": "Lập hồ sơ hộ kinh doanh và thành lập doanh nghiệp",
+      "en": "Prepare Vietnam business registration and launch checks"
     },
     "industries": [
       "startup",
@@ -973,13 +973,24 @@
       "management"
     ],
     "keywords": [
-      "pháp lý startup",
-      "đăng ký doanh nghiệp",
+      "đăng ký kinh doanh",
+      "hộ kinh doanh",
+      "thành lập doanh nghiệp",
+      "mở công ty",
+      "TNHH",
+      "cổ phần",
+      "hợp danh",
+      "DNTN",
+      "chủ sở hữu hưởng lợi",
       "giấy phép kinh doanh",
-      "founder agreement"
+      "pháp lý startup",
+      "góp vốn",
+      "founder agreement",
+      "business registration",
+      "Vietnam"
     ],
     "path": "skills/dataskill-startup-legal-vn",
-    "version": "1.0.0",
+    "version": "2.0.0",
     "source": "original",
     "license": "MIT",
     "targets": [
@@ -987,9 +998,9 @@
       "claude-code",
       "codex"
     ],
-    "example": "Hai người lập SaaS tại Việt Nam, một người góp mã nguồn. Cần kiểm tra gì trước khi bán?",
-    "exampleEn": "Two founders in Vietnam contribute cash and code. What should they verify before selling?",
-    "expected": "Mã viết tại công ty cũ → kiểm tra hợp đồng và lịch sử commit đã che thông tin → chưa đưa vào bản thương mại trước khi làm rõ quyền."
+    "example": "Hai người lập công ty TNHH tại TP.HCM, góp 60 và 40 triệu, bán phần mềm qua web. Lập danh sách giấy tờ, người ký và việc cần làm trước khi thu tiền.",
+    "exampleEn": "Two founders in Vietnam plan a limited company with 60/40 ownership and online sales. Prepare a filing checklist and launch review.",
+    "expected": "Mẫu 03, điều lệ, Mẫu 06, rà Mẫu 10 và định danh. Kiểm quyền với mã, công bố, lịch góp vốn và chức năng đặt hàng trước khi bán."
   },
   {
     "name": "dataskill-startup-data-vn",

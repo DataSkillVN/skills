@@ -39,7 +39,7 @@
 | [Build an editable slide narrative](skills/dataskill-slide-studio/SKILL.md) | `dataskill-slide-studio` | [Demo](skills/dataskill-slide-studio/example.md) |
 | [Design a distinctive interface](skills/dataskill-ui-craft/SKILL.md) | `dataskill-ui-craft` | [Demo](skills/dataskill-ui-craft/example.md) |
 | [Validate a startup idea](skills/dataskill-startup-validation/SKILL.md) | `dataskill-startup-validation` | [Demo](skills/dataskill-startup-validation/example.md) |
-| [Map pre-launch legal issues in Vietnam](skills/dataskill-startup-legal-vn/SKILL.md) | `dataskill-startup-legal-vn` | [Demo](skills/dataskill-startup-legal-vn/example.md) |
+| [Prepare Vietnam business registration and launch checks](skills/dataskill-startup-legal-vn/SKILL.md) | `dataskill-startup-legal-vn` | [Demo](skills/dataskill-startup-legal-vn/example.md) |
 | [Review startup data flows in Vietnam](skills/dataskill-startup-data-vn/SKILL.md) | `dataskill-startup-data-vn` | [Demo](skills/dataskill-startup-data-vn/example.md) |
 | [Plan runway and growth](skills/dataskill-startup-growth/SKILL.md) | `dataskill-startup-growth` | [Demo](skills/dataskill-startup-growth/example.md) |
 
